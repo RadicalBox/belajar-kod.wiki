@@ -1,4 +1,4 @@
-# Selamat datang ke belajar-git wiki!
+# Selamat datang ke Wiki untuk Belajar Kod!
 
 ## Pengenalan
 
